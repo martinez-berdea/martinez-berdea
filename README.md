@@ -4,9 +4,9 @@
 
 * Visita mi [Linkedin personal](https://www.linkedin.com/in/jos%C3%A9-mart%C3%ADnez-estrada-997b77208/)
 
-* Mi [portfolio profesional](https://www.jxse.site/) 💼
+* Mi [portfolio profesional](https://www.jxse.site/)
   
-* Fundador del proyecto [ALGRANO S.L.](https://github.com/Jxse111/ALGRANO_SL_PROCESO_MVC) ☕
+* CTO de [ESQUILS]([https://github.com/Jxse111/ALGRANO_SL_PROCESO_MVC](https://esquils.com/))
 
  ## 🛠️ Tech Stack 
 ![JavaScript](https://img.shields.io/badge/-.js-yellow?style=for-the-badge&logo=javascript)
