@@ -21,7 +21,7 @@ Creo aplicaciones web y móviles que se usan cada día en oficina, almacén y ca
 
 ## Stack
 
-| | | |
+| Área | | Tecnologías |
 |:--|:--|:--|
 | **Frontend** | <img src="https://skillicons.dev/icons?i=ts,react,vue,vite,tailwind,materialui" height="40" alt=""> | TypeScript, React, Vue, Vite, Tailwind CSS, MUI |
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,py,fastapi" height="40" alt=""> | Node.js, Express, Fastify, Python, FastAPI |
@@ -32,7 +32,7 @@ Creo aplicaciones web y móviles que se usan cada día en oficina, almacén y ca
 
 ## Proyecto propio
 
-**[ALGRANO S.L.](https://github.com/Jxse111/ALGRANO_SL_PROCESO_MVC)** ☕ Soy el fundador del proyecto.
+**[ALGRANO S.L.](https://github.com/Jxse111/ALGRANO_SL_PRODUCCION)** ☕ Soy el fundador del proyecto.
 
 ## Actividad
 
