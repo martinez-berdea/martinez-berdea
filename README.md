@@ -1,25 +1,44 @@
-## Buenas, mi nombre es José
+<div align="center">
 
-* Soy desarrollador Full Stack de [Almeria,Andalucia,España](https://maps.apple.com/place?auid=10083114876911050888&lsp=9902) 🇪🇸
+# José Martínez
 
-* Visita mi [Linkedin personal](https://www.linkedin.com/in/jos%C3%A9-mart%C3%ADnez-estrada-997b77208/)
+**Desarrollador Full Stack en Berdea SAT · Almería, España**
 
-* Mi [portfolio profesional](https://www.jxse.site/)
-  
-* CTO de [ESQUILS]([https://github.com/Jxse111/ALGRANO_SL_PROCESO_MVC](https://esquils.com/))
+Creo aplicaciones web y móviles que se usan cada día en oficina, almacén y calidad.
 
- ## 🛠️ Tech Stack 
-![JavaScript](https://img.shields.io/badge/-.js-yellow?style=for-the-badge&logo=javascript)
-![PHP](https://img.shields.io/badge/-.php-777bb4?style=for-the-badge&logo=php)
-![SQL](https://img.shields.io/badge/-.sql-4479A1?style=for-the-badge&logo=mysql)
-![CSS](https://img.shields.io/badge/-.css-264de4?style=for-the-badge&logo=css3&logoColor=white)
-![HTML](https://img.shields.io/badge/-.html-e34c26?style=for-the-badge&logo=html5&logoColor=white)
-![Java](https://img.shields.io/badge/-.java-007396?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/-.py-3776AB?style=for-the-badge&logo=python&logoColor=white)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jxse.site-0969da?style=flat-square&logo=googlechrome&logoColor=white)](https://www.jxse.site/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-José_Martínez-0969da?style=flat-square)](https://www.linkedin.com/in/jos%C3%A9-mart%C3%ADnez-estrada-997b77208/)
+[![GitHub personal](https://img.shields.io/badge/GitHub_personal-Jxse111-0969da?style=flat-square&logo=github&logoColor=white)](https://github.com/Jxse111)
 
-![Vue.js](https://img.shields.io/badge/-Vue.js-42b883?style=for-the-badge&logo=vue.js&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+</div>
 
-## Github Stats 
-[![GitHub Streak](https://streak-stats.demolab.com?user=martinez-berdea&theme=transparent&hide_border=true&locale=es&short_numbers=true&date_format=j%2Fn%5B%2FY%5D)](https://git.io/streak-stats)
+## En qué trabajo
+
+- **Aplicaciones de gestión**: web y Android con una sola base de código.
+- **Datos**: cuadros de mando, analítica y APIs sobre SQL Server.
+- **IA aplicada**: asistentes y lectura automática de documentos.
+- **Entrega**: integración continua y despliegues versionados.
+
+## Stack
+
+| | | |
+|:--|:--|:--|
+| **Frontend** | <img src="https://skillicons.dev/icons?i=ts,react,vue,vite,tailwind,materialui" height="40" alt=""> | TypeScript, React, Vue, Vite, Tailwind CSS, MUI |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,py,fastapi" height="40" alt=""> | Node.js, Express, Fastify, Python, FastAPI |
+| **Datos** | <img src="https://img.shields.io/badge/SQL_Server-242938?style=for-the-badge" height="32" alt=""> | SQL Server, T-SQL, ECharts, Recharts |
+| **Móvil** | <img src="https://skillicons.dev/icons?i=androidstudio,firebase" height="40" alt=""> | Capacitor, Android, Firebase |
+| **IA** | <img src="https://img.shields.io/badge/Claude-242938?style=for-the-badge&logo=claude" height="32" alt=""> | Claude, LangChain, LangGraph |
+| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,githubactions,powershell,vitest" height="40" alt=""> | Docker, GitHub Actions, PowerShell, Vitest |
+
+## Proyecto propio
+
+**[ALGRANO S.L.](https://github.com/Jxse111/ALGRANO_SL_PROCESO_MVC)** ☕ Soy el fundador del proyecto.
+
+## Actividad
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=martinez-berdea&theme=github-dark-blue&hide_border=true&locale=es&background=00000000">
+  <img src="https://streak-stats.demolab.com?user=martinez-berdea&theme=default&hide_border=true&locale=es&background=00000000" alt="Contribuciones y racha de martinez-berdea en GitHub">
+</picture>
+</div>
